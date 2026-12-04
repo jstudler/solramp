@@ -29,7 +29,7 @@ RUN --mount=type=cache,target=/root/.cache/uv,id=uv-${TARGETARCH},sharing=locked
     uv sync --frozen --no-dev --no-editable
 
 
-FROM python:3.12-slim-bookworm@sha256:935c3c5b12357a7e10caa9c1e6ca5692344d97cf229832ef584be2cec9fc03df AS runtime
+FROM python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64 AS runtime
 
 # gphoto2 CLI: UsbTransport shells out to `gphoto2 --auto-detect`; the python
 #   wheel does not ship it. Leaves a second libgphoto2 in the image on purpose.
